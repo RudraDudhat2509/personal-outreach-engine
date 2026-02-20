@@ -1,0 +1,6 @@
+__pycache__/
+.env
+credentials.json
+*.csv
+*.log
+venv/
