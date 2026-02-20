@@ -10,7 +10,7 @@
 An end-to-end automation system for sourcing, scoring, personalizing, and tracking job outreach — with continuous learning through reply classification.
 
 Author: Rudra Dudhat  
-GitHub: https://github.com/rudradudhtat2509
+GitHub: https://github.com/rudradudhat2509
 
 ---
 
