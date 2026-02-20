@@ -1,4 +1,5 @@
-# 🎯 Rudra's Job Outreach Pipeline
+
+# Job Outreach Pipeline
 
 Automated job scraping → scoring → email generation → reply tracking → classifier.
 
